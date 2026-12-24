@@ -45,13 +45,26 @@ A warehouse system: receiving, storage, counts, picking and shipping, from a des
 
 **What's tested:** all three have end-to-end tests across Chromium, Firefox and WebKit (Safari's engine), and across phone, tablet and desktop screens. Not every test runs in every combination. **What isn't:** online payments have only run with simulated notifications, and the warehouse hardware (scanners, printers, scales, robots) only with simulators.
 
-## How I work with AI
+## What I do differently
 
-AI writes most of the code, and drafts the tests and manuals. I define the problem, decide what must never happen, and choose what ships. Then a separate review tries to prove me wrong.
+Anyone can build an app with AI today. I don't stop when it works: I look after the whole path, from the first definition to the last test.
 
-## Why I teach in Spanish
+1. **Define.** I start with what must never happen. The key decisions are written down with their reasons: [store](https://github.com/AzahidGarcia/tienda-abierta-v1/blob/main/docs/DECISIONES.md), [practice](https://github.com/AzahidGarcia/consultorio-abierto-v1/blob/main/docs/DECISIONES.md), [warehouse](https://github.com/AzahidGarcia/almacen-abierto-v1/blob/main/docs/DECISIONES.md).
+2. **Build.** AI writes most of the code, and drafts the tests and manuals. I choose what ships.
+3. **Audit.** I look at the result as the operator in a hurry, as the engineer, as the designer and as the person trying to break it. Then a separate review tries to prove me wrong.
+4. **Show it, failures included.** The warehouse system clashed 6,718 times in its first load test with 50 simulated workers. After the fix, zero. [Both runs are public](https://github.com/AzahidGarcia/almacen-abierto-v1/blob/main/docs/procesos/escalas.md). So is the [check against its plan](https://github.com/AzahidGarcia/almacen-abierto-v1/blob/main/docs/cumplimiento.md): of 368 points, 303 are done, 40 are partial, 22 have only been tested with simulators and 3 are missing.
 
-About half of all websites are in English and around 6% are in Spanish ([W3Techs](https://w3techs.com/technologies/cross/content_language/ranking), December 2026). Spanish-speaking developers and researchers deserve recognition, and teaching in Spanish is how I support the ones starting out. That project is called Strivark. The code from the videos is [here](https://github.com/Strivark-IA-Content/ejemplos).
+## Why the names are in Spanish
+
+Tienda, Consultorio and Almacén Abierto have Spanish names, screens and manuals on purpose. About half of all websites are in English and around 6% are in Spanish ([W3Techs](https://w3techs.com/technologies/cross/content_language/ranking), December 2026). Spanish-speaking developers and researchers deserve recognition, and building and teaching in Spanish is how I support the ones starting out. The teaching project is called Strivark. The code from the videos is [here](https://github.com/Strivark-IA-Content/ejemplos).
+
+## Let's start with the work
+
+I'm looking for a team that builds with AI and cares about what it must never do. Remote from Mexico, or open to relocation.
+
+AI is a tool that keeps changing, and nobody has it all figured out, me included. Hiring is still catching up, and many processes have become long and impersonal for the people on both sides. I'd rather have a direct conversation than endless rounds: open one of these systems, try to break it, and ask me why I built it that way.
+
+If you have a role in mind, write to me on [LinkedIn](https://linkedin.com/in/azahidgarcia).
 
 ## Tools and contact
 
