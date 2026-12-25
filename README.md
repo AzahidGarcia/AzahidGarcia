@@ -5,6 +5,8 @@
 
 # Hi, I'm Aza
 
+**English** · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [Português](README.pt-BR.md) · [Deutsch](README.de.md)
+
 I build AI systems and check whether they really work.
 
 ## Start here: the judge that was too generous
@@ -23,7 +25,7 @@ The limits: 20 postings, one labeler (me), and a cutoff chosen on those same 20.
 
 ## Open systems
 
-Three systems, free to use, change and install. The first two grew out of work for real clients. The third comes from my years in warehouse software. The interfaces and manuals are in Spanish, with a few table headers still in English.
+Three systems, free to use, change and install. The first two grew out of work for real clients. The third comes from my years in warehouse software. Their READMEs are in six languages. The screens and manuals are in Spanish today, and their translations are under way.
 
 ### [Tienda Abierta](https://github.com/AzahidGarcia/tienda-abierta-v1)
 
@@ -56,7 +58,7 @@ Anyone can build an app with AI today. I don't stop when it works: I look after 
 
 ## Why the names are in Spanish
 
-Tienda, Consultorio and Almacén Abierto have Spanish names, screens and manuals on purpose. About half of all websites are in English and around 6% are in Spanish ([W3Techs](https://w3techs.com/technologies/cross/content_language/ranking), December 2026). Spanish-speaking developers and researchers deserve recognition, and building and teaching in Spanish is how I support the ones starting out. The teaching project is called Strivark. The code from the videos is [here](https://github.com/Strivark-IA-Content/ejemplos).
+Tienda, Consultorio and Almacén Abierto were born in Spanish, names included, on purpose. About half of all websites are in English and around 6% are in Spanish ([W3Techs](https://w3techs.com/technologies/cross/content_language/ranking), December 2026). Spanish-speaking developers and researchers deserve recognition, and building and teaching in Spanish is how I support the ones starting out. The teaching project is called Strivark. The code from the videos is [here](https://github.com/Strivark-IA-Content/ejemplos).
 
 ## Let's start with the work
 
