@@ -67,11 +67,7 @@ With AI, I don't need to master a tool before I start using it. I need to know e
 | Frontend | TypeScript, React, Next.js, Vite, Tailwind CSS, Radix UI, Framer Motion |
 | Quality and delivery | Playwright, Vitest, Docker, GitHub Actions, Git |
 
-<details>
-<summary><b>At work, in client projects and in my own workflow</b></summary>
-<br>
-
-| | |
+| At work, in client projects and in my own workflow | |
 |---|---|
 | AI | Claude Code, MCP, Pydantic AI, OpenAI SDK, Gemini, Copilot, Ollama, RAG with pgvector, multi-agent orchestration, structured outputs, ElevenLabs |
 | Warehouse and enterprise | Blue Yonder WMS (technical and functional certifications), MOCA, Integrator, RF screens, ZPL labels, EDI, XML, Jira |
@@ -79,8 +75,6 @@ With AI, I don't need to master a tool before I start using it. I need to know e
 | Data and automation | Oracle, MongoDB, pandas, Power BI, Power Apps, Power Automate, n8n, Postman, Datadog |
 | Design and motion | Blender, GSAP, SVG |
 | Languages | Spanish (native), English (C1, Cambridge) |
-
-</details>
 
 ## Why the names are in Spanish
 

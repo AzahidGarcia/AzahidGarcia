@@ -67,11 +67,7 @@
 | 前端 | TypeScript、React、Next.js、Vite、Tailwind CSS、Radix UI、Framer Motion |
 | 质量与交付 | Playwright、Vitest、Docker、GitHub Actions、Git |
 
-<details>
-<summary><b>在工作中、客户项目中，以及我自己的工作流里</b></summary>
-<br>
-
-| | |
+| 在工作中、客户项目中，以及我自己的工作流里 | |
 |---|---|
 | AI | Claude Code、MCP、Pydantic AI、OpenAI SDK、Gemini、Copilot、Ollama、基于 pgvector 的 RAG、多智能体编排、结构化输出、ElevenLabs |
 | 仓库与企业系统 | Blue Yonder WMS（技术与功能双认证）、MOCA、Integrator、RF 屏幕、ZPL 标签、EDI、XML、Jira |
@@ -79,8 +75,6 @@
 | 数据与自动化 | Oracle、MongoDB、pandas、Power BI、Power Apps、Power Automate、n8n、Postman、Datadog |
 | 设计与动效 | Blender、GSAP、SVG |
 | 语言 | 西班牙语（母语）、英语（C1，剑桥） |
-
-</details>
 
 ## 为什么用西班牙语命名
 

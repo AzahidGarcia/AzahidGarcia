@@ -67,11 +67,7 @@ Mit KI muss ich ein Werkzeug nicht beherrschen, bevor ich es einsetze. Ich muss 
 | Frontend | TypeScript, React, Next.js, Vite, Tailwind CSS, Radix UI, Framer Motion |
 | Qualität und Auslieferung | Playwright, Vitest, Docker, GitHub Actions, Git |
 
-<details>
-<summary><b>Im Job, in Kundenprojekten und in meinem eigenen Workflow</b></summary>
-<br>
-
-| | |
+| Im Job, in Kundenprojekten und in meinem eigenen Workflow | |
 |---|---|
 | KI | Claude Code, MCP, Pydantic AI, OpenAI SDK, Gemini, Copilot, Ollama, RAG mit pgvector, Multi-Agent-Orchestrierung, strukturierte Ausgaben, ElevenLabs |
 | Lager und Unternehmenssoftware | Blue Yonder WMS (technische und funktionale Zertifizierungen), MOCA, Integrator, RF-Masken, ZPL-Etiketten, EDI, XML, Jira |
@@ -79,8 +75,6 @@ Mit KI muss ich ein Werkzeug nicht beherrschen, bevor ich es einsetze. Ich muss 
 | Daten und Automatisierung | Oracle, MongoDB, pandas, Power BI, Power Apps, Power Automate, n8n, Postman, Datadog |
 | Design und Animation | Blender, GSAP, SVG |
 | Sprachen | Spanisch (Muttersprache), Englisch (C1, Cambridge) |
-
-</details>
 
 ## Warum die Namen spanisch sind
 

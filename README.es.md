@@ -67,11 +67,7 @@ Con IA, no necesito dominar una herramienta antes de empezar a usarla. Necesito 
 | Frontend | TypeScript, React, Next.js, Vite, Tailwind CSS, Radix UI, Framer Motion |
 | Calidad y entrega | Playwright, Vitest, Docker, GitHub Actions, Git |
 
-<details>
-<summary><b>En el trabajo, en proyectos de clientes y en mi propio flujo de trabajo</b></summary>
-<br>
-
-| | |
+| En el trabajo, en proyectos de clientes y en mi propio flujo de trabajo | |
 |---|---|
 | IA | Claude Code, MCP, Pydantic AI, OpenAI SDK, Gemini, Copilot, Ollama, RAG con pgvector, orquestación multiagente, salidas estructuradas, ElevenLabs |
 | Almacenes y empresa | Blue Yonder WMS (certificaciones técnica y funcional), MOCA, Integrator, pantallas RF, etiquetas ZPL, EDI, XML, Jira |
@@ -79,8 +75,6 @@ Con IA, no necesito dominar una herramienta antes de empezar a usarla. Necesito 
 | Datos y automatización | Oracle, MongoDB, pandas, Power BI, Power Apps, Power Automate, n8n, Postman, Datadog |
 | Diseño y animación | Blender, GSAP, SVG |
 | Idiomas | Español (nativo), inglés (C1, Cambridge) |
-
-</details>
 
 ## Por qué los nombres están en español
 

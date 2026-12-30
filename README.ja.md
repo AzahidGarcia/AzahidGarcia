@@ -67,11 +67,7 @@ AIがあれば、ツールを使いこなせるようになってから使い始
 | フロントエンド | TypeScript、React、Next.js、Vite、Tailwind CSS、Radix UI、Framer Motion |
 | 品質とデリバリー | Playwright、Vitest、Docker、GitHub Actions、Git |
 
-<details>
-<summary><b>仕事、クライアントのプロジェクト、自分のワークフローで</b></summary>
-<br>
-
-| | |
+| 仕事、クライアントのプロジェクト、自分のワークフローで | |
 |---|---|
 | AI | Claude Code、MCP、Pydantic AI、OpenAI SDK、Gemini、Copilot、Ollama、pgvectorを使ったRAG、マルチエージェントのオーケストレーション、構造化出力、ElevenLabs |
 | 倉庫と業務システム | Blue Yonder WMS（技術・機能の両認定）、MOCA、Integrator、RF画面、ZPLラベル、EDI、XML、Jira |
@@ -79,8 +75,6 @@ AIがあれば、ツールを使いこなせるようになってから使い始
 | データと自動化 | Oracle、MongoDB、pandas、Power BI、Power Apps、Power Automate、n8n、Postman、Datadog |
 | デザインとモーション | Blender、GSAP、SVG |
 | 言語 | スペイン語（母語）、英語（C1、ケンブリッジ英検） |
-
-</details>
 
 ## 名前がスペイン語である理由
 
