@@ -7,69 +7,87 @@
 
 [English](README.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [Português](README.pt-BR.md) · **Deutsch**
 
-Ich baue KI-Systeme und prüfe, ob sie wirklich funktionieren.
+Ich bin Applied AI Engineer aus Mexiko. Ich baue komplette Systeme mit KI und teste, was sie niemals tun dürfen.
 
-## Fang hier an: der Juror, der zu großzügig war
+| In 30 Sekunden | |
+|---|---|
+| **Gebaut** | Drei Open-Source-Systeme: ein Lager, eine Praxis und ein Shop |
+| **Getestet** | **Bestand:** 100 Bestellungen für den letzten Artikel, 1 bestätigt und 99 gestoppt. **Datenschutz:** 50 Shops, die sich eine Laderampe teilen, 27.700 Zeilen geprüft, 0 von einem anderen Shop. **Tempo:** 50 Arbeitskräfte in einem Lager, von 16 auf 317 Aufgaben pro Sekunde. Simulierte Nutzer, öffentliche Ergebnisse |
+| **Vorher** | Gut drei Jahre (2022 bis 2025) Einführung von Lagersoftware in Lateinamerika und Europa |
+| **Budget** | Ein M1-Mac, ein Claude-Pro-Abo und kostenlose Tarife |
+| **Gesucht** | Ein Team, das mit KI baut. Remote aus Mexiko oder mit Bereitschaft zum Umzug |
 
-[**llm-judge-calibration**](https://github.com/AzahidGarcia/llm-judge-calibration)
+## Drei Systeme, die du sofort öffnen kannst
 
-Ich habe einen KI-Juror gebaut, der Stellenanzeigen bewertet. Einer gab er 93 Punkte, ehrlich gewesen wären 48. Das Bewertungsschema vergab für jede teilweise Übereinstimmung Punkte, also habe ich es umgedreht: bei 100 anfangen und für jede Lücke abziehen.
+Du kannst sie kostenlos nutzen, verändern und installieren. Die ersten beiden sind aus Arbeit für echte Kunden entstanden. Das dritte stammt aus meinen Jahren mit Lagersoftware. Ihre READMEs gibt es in sechs Sprachen. Oberflächen und Handbücher sind heute auf Spanisch, ihre Übersetzungen sind in Arbeit.
 
-| | Vorher | Nachher |
-|---|---|---|
-| Falsch-positiv-Rate | 73 % (8 von 11) | 9 % (1 von 11) |
-| Precision | 53 % | 89 % |
-| Recall | 100 % | 89 % |
+### [Almacén Abierto](https://github.com/AzahidGarcia/almacen-abierto-v1/blob/main/README.de.md)
 
-Die Grenzen: 20 Anzeigen, eine einzige Person, die gelabelt hat (ich), und ein Schwellenwert, der an denselben 20 festgelegt wurde. Die Tabelle lässt sich aus gespeicherten Ausgaben reproduzieren, ganz ohne API-Schlüssel. Die ganze Geschichte steht in der [Fallstudie](https://portfolio-azahid-garcia.vercel.app/research/job-agent-calibration).
+<a href="https://github.com/AzahidGarcia/almacen-abierto-v1/blob/main/README.de.md"><img src="assets/almacen.png" alt="Almacén Abierto: ein Lager und die Bestandsansicht mit einem simulierten Assistenten, der eine Umbuchung vorschlägt, bevor jemand sie freigibt"></a>
 
-## Offene Systeme
+**Lagerverwaltung, vom Lkw bis zur Kundschaft.** Wareneingang, Einlagerung, Inventur, Kommissionierung und Versand, am Desktop oder auf dem Handy. Was nie passieren darf: dass ein Datensatz gelöscht wird. Ein Fehler wird mit einer weiteren Buchung korrigiert, so bleibt die Historie erhalten. Apache 2.0.
 
-Drei Systeme, die du kostenlos nutzen, ändern und installieren kannst. Die ersten beiden sind aus Arbeit für echte Kunden entstanden. Das dritte kommt aus meinen Jahren mit Lagersoftware. Die READMEs gibt es in sechs Sprachen. Oberflächen und Handbücher sind derzeit auf Spanisch, die Übersetzung läuft.
-
-### [Tienda Abierta](https://github.com/AzahidGarcia/tienda-abierta-v1/blob/main/README.de.md)
-
-<a href="https://github.com/AzahidGarcia/tienda-abierta-v1/blob/main/README.de.md"><img src="assets/tienda.png" alt="Tienda Abierta: Shop und Bestellübersicht mit Beispieldaten"></a>
-
-Spanisch für „offener Laden“: ein Onlineshop mit Verwaltungsbereich für kleine Geschäfte, die über WhatsApp oder soziale Netzwerke verkaufen. Eingerichtet für fünf Branchen und dazu eine allgemeine Variante, Online-Zahlung optional. MIT.
+`TypeScript` `Hono` `React` `PostgreSQL` `Docker` `Claude API`
 
 ### [Consultorio Abierto](https://github.com/AzahidGarcia/consultorio-abierto-v1/blob/main/README.de.md)
 
 <a href="https://github.com/AzahidGarcia/consultorio-abierto-v1/blob/main/README.de.md"><img src="assets/consultorio.png" alt="Consultorio Abierto: Wochenkalender und Freigabeanfragen mit Beispieldaten"></a>
 
-Spanisch für „offene Praxis“: Termine, Akten, Zahlungen und Freigaben für Angebote wie Therapie, Ernährungsberatung oder Nachhilfe. Vier Kontotypen mit unterschiedlichen Berechtigungen und Zwei-Faktor-Authentifizierung. MIT.
+**Termine, Akten, Zahlungen und Freigaben** für Praxen, etwa für Therapie, Ernährungsberatung oder Nachhilfe. Was nie passieren darf: dass eine Fachkraft die Patientinnen und Patienten einer anderen Fachkraft sieht. Das prüfen sowohl die App als auch die Datenbank. MIT.
 
-### [Almacén Abierto](https://github.com/AzahidGarcia/almacen-abierto-v1/blob/main/README.de.md)
+`TypeScript` `Next.js` `Supabase` `Row-level security` `Python` `FastAPI`
 
-<a href="https://github.com/AzahidGarcia/almacen-abierto-v1/blob/main/README.de.md"><img src="assets/almacen.png" alt="Almacén Abierto: ein Lager und die Bestandsansicht mit einem simulierten Assistenten, der eine Bewegung vorschlägt, bevor jemand sie freigibt"></a>
+### [Tienda Abierta](https://github.com/AzahidGarcia/tienda-abierta-v1/blob/main/README.de.md)
 
-Spanisch für „offenes Lager“: ein Lagersystem für Wareneingang, Lagerung, Zählungen, Kommissionierung und Versand, am Desktop oder am Handy. Ein Fehler wird mit einer weiteren Bewegung korrigiert, der Verlauf bleibt also erhalten. Dahinter stehen etwas mehr als drei Jahre (2022 bis 2025), in denen ich bei einem Beratungsunternehmen für Logistiksoftware Lagersoftware eingeführt habe. Apache 2.0.
+<a href="https://github.com/AzahidGarcia/tienda-abierta-v1/blob/main/README.de.md"><img src="assets/tienda.png" alt="Tienda Abierta: Shop und Bestellübersicht mit Beispieldaten"></a>
 
-**Was getestet ist:** Alle drei haben End-to-End-Tests, verteilt über Chromium, Firefox und WebKit (die Engine von Safari) sowie über Handy-, Tablet- und Desktop-Bildschirme. Nicht jeder Test läuft in jeder Kombination. **Was nicht:** Online-Zahlungen liefen bisher nur mit simulierten Benachrichtigungen, die Lagerhardware (Scanner, Drucker, Waagen, Roboter) nur mit Simulatoren.
+**Ein Onlineshop mit Verwaltungsoberfläche** für kleine Läden, die über WhatsApp oder Social Media verkaufen. Was nie passieren darf: etwas verkaufen, das nicht auf Lager ist. MIT.
 
-## Was ich anders mache
+`TypeScript` `Next.js` `Supabase` `PostgreSQL functions` `Playwright`
 
-Mit KI kann heute jeder eine App bauen. Ich höre nicht auf, sobald sie läuft: Ich kümmere mich um den ganzen Weg, von der ersten Definition bis zum letzten Test.
+**Was nicht getestet ist:** Onlinezahlungen liefen bisher nur mit simulierten Benachrichtigungen, die Lagerhardware (Scanner, Drucker, Waagen, Roboter) nur mit Simulatoren.
 
-1. **Definieren.** Ich fange mit dem an, was nie passieren darf. Die wichtigsten Entscheidungen sind mitsamt Begründung festgehalten: [Laden](https://github.com/AzahidGarcia/tienda-abierta-v1/blob/main/docs/DECISIONES.md), [Praxis](https://github.com/AzahidGarcia/consultorio-abierto-v1/blob/main/docs/DECISIONES.md), [Lager](https://github.com/AzahidGarcia/almacen-abierto-v1/blob/main/docs/DECISIONES.md).
-2. **Bauen.** Die KI schreibt den Großteil des Codes und entwirft die Tests und Handbücher. Was veröffentlicht wird, entscheide ich.
-3. **Prüfen.** Ich sehe mir das Ergebnis aus Sicht der Bedienkraft unter Zeitdruck an, als Ingenieur, als Designer und als jemand, der es kaputt machen will. Danach versucht eine separate Prüfung, mich zu widerlegen.
-4. **Zeigen, auch die Fehlschläge.** Im ersten Lasttest mit 50 simulierten Arbeitskräften kam es im Lagersystem zu 6.718 Konflikten. Nach der Korrektur: null. [Beide Durchläufe sind öffentlich](https://github.com/AzahidGarcia/almacen-abierto-v1/blob/main/docs/procesos/escalas.md). Der [Abgleich mit dem Plan](https://github.com/AzahidGarcia/almacen-abierto-v1/blob/main/docs/cumplimiento.md) ist es auch: Von 368 Punkten sind 303 erledigt, 40 teilweise erfüllt, 22 nur mit Simulatoren getestet, und 3 fehlen.
+## Wie ich arbeite
+
+1. **Definieren.** Ich fange bei dem an, was nie passieren darf, und halte die wichtigen Entscheidungen mit ihren Gründen schriftlich fest: [Lager](https://github.com/AzahidGarcia/almacen-abierto-v1/blob/main/docs/DECISIONES.md), [Praxis](https://github.com/AzahidGarcia/consultorio-abierto-v1/blob/main/docs/DECISIONES.md), [Shop](https://github.com/AzahidGarcia/tienda-abierta-v1/blob/main/docs/DECISIONES.md).
+2. **Bauen.** Die KI schreibt den Großteil des Codes und entwirft die Tests und Handbücher. Ich entscheide, was veröffentlicht wird.
+3. **Prüfen.** Ich schaue mir das Ergebnis an wie jemand, der es unter Zeitdruck bedient, wie ein Engineer, wie ein Designer und wie jemand, der es kaputt machen will. Danach versucht ein separates Review, mir Fehler nachzuweisen.
+4. **Absichtlich kaputt machen, bevor es jemand anderes tut.** Für den Tempotest habe ich 50 simulierte Arbeitskräfte gleichzeitig ins Lagersystem geschickt. 6.718-mal griff jemand nach einer Aufgabe, die schon vergeben war. Das System hat jeden dieser Versuche abgelehnt, sodass jede Aufgabe genau eine zuständige Person behielt, aber die Ablehnungen haben alle ausgebremst. Ich habe geändert, wie es die Arbeit verteilt, und denselben Test noch einmal laufen lassen: null wiederholte Versuche. Genau dafür ist ein Lasttest da. [Beide Durchläufe sind öffentlich](https://github.com/AzahidGarcia/almacen-abierto-v1/blob/main/docs/procesos/escalas.md), und auch [was noch fehlt](https://github.com/AzahidGarcia/almacen-abierto-v1/blob/main/docs/cumplimiento.md).
+
+Ein kleines Budget gehört zur Methode. Wenn die Nutzung begrenzt ist, lernst du, eine Aufgabe gut zu definieren, bevor du fragst, und die Antwort zu prüfen, bevor du noch einmal fragst.
+
+## Werkzeuge
+
+Mit KI muss ich ein Werkzeug nicht beherrschen, bevor ich es einsetze. Ich muss genug wissen, um das Richtige anzufragen und zu merken, wenn die Antwort falsch ist. Diese habe ich eingesetzt, und wo.
+
+| Im öffentlichen Code | |
+|---|---|
+| KI | Claude API, LLM-Evaluation, Assistenten, die mit mehreren Anbietern funktionieren, Berechtigungen und Guardrails, Anleitungen für Coding-Agents (AGENTS.md, llms.txt) |
+| Backend und Daten | Python, FastAPI, Pydantic, Node.js, Hono, PostgreSQL, SQL, Supabase, Row-level security, REST-APIs, Webhooks |
+| Frontend | TypeScript, React, Next.js, Vite, Tailwind CSS, Radix UI, Framer Motion |
+| Qualität und Auslieferung | Playwright, Vitest, Docker, GitHub Actions, Git |
+
+<details>
+<summary><b>Im Job, in Kundenprojekten und in meinem eigenen Workflow</b></summary>
+<br>
+
+| | |
+|---|---|
+| KI | Claude Code, MCP, Pydantic AI, OpenAI SDK, Gemini, Copilot, Ollama, RAG mit pgvector, Multi-Agent-Orchestrierung, strukturierte Ausgaben, ElevenLabs |
+| Lager und Unternehmenssoftware | Blue Yonder WMS (technische und funktionale Zertifizierungen), MOCA, Integrator, RF-Masken, ZPL-Etiketten, EDI, XML, Jira |
+| Cloud und Systeme | Azure (virtuelle Maschinen, App Service, SQL), AWS, Google Cloud, IBM Cloud, Vercel, Linux, Windows, macOS, VPN, SSH, TCP/IP, DNS |
+| Daten und Automatisierung | Oracle, MongoDB, pandas, Power BI, Power Apps, Power Automate, n8n, Postman, Datadog |
+| Design und Animation | Blender, GSAP, SVG |
+| Sprachen | Spanisch (Muttersprache), Englisch (C1, Cambridge) |
+
+</details>
 
 ## Warum die Namen spanisch sind
 
-Tienda, Consultorio und Almacén Abierto sind auf Spanisch entstanden, samt Namen, und das mit Absicht. Etwa die Hälfte aller Websites ist auf Englisch, rund 6 % sind auf Spanisch ([W3Techs](https://w3techs.com/technologies/cross/content_language/ranking), Dezember 2026). Spanischsprachige Menschen in Entwicklung und Forschung verdienen Anerkennung, und auf Spanisch zu bauen und zu unterrichten ist meine Art, die zu unterstützen, die gerade anfangen. Das Lernprojekt heißt Strivark. Den Code aus den Videos findest du [hier](https://github.com/Strivark-IA-Content/ejemplos).
+Sie sind auf Spanisch entstanden, mit Absicht. Etwa die Hälfte aller Websites ist auf Englisch, rund 6 % sind auf Spanisch ([W3Techs](https://w3techs.com/technologies/cross/content_language/ranking), Dezember 2026). Auf Spanisch zu bauen und zu unterrichten ist meine Art, Menschen zu unterstützen, die in meiner Sprache gerade anfangen. Das Lernprojekt heißt Strivark, und den Code aus seinen Videos findest du [hier](https://github.com/Strivark-IA-Content/ejemplos).
 
 ## Fangen wir mit der Arbeit an
 
-Ich suche ein Team, das mit KI baut und dem wichtig ist, was sie niemals tun darf. Remote aus Mexiko, oder ich ziehe um.
+Niemand hat KI komplett durchschaut, ich auch nicht, und das Recruiting hinkt noch hinterher. Mir ist ein direktes Gespräch lieber als endlose Runden: Öffne eines dieser Systeme, versuch, es kaputt zu machen, und frag mich, warum ich es so gebaut habe.
 
-KI ist ein Werkzeug, das sich ständig verändert, und niemand hat sie ganz durchschaut, ich auch nicht. Das Recruiting zieht erst noch nach, und viele Verfahren sind für die Menschen auf beiden Seiten lang und unpersönlich geworden. Ein direktes Gespräch ist mir lieber als endlose Runden: Öffne eines dieser Systeme, versuch, es kaputt zu machen, und frag mich, warum ich es so gebaut habe.
-
-Wenn du eine Stelle im Kopf hast, schreib mir auf [LinkedIn](https://linkedin.com/in/azahidgarcia).
-
-## Werkzeuge und Kontakt
-
-Python · TypeScript/Next.js · PostgreSQL/Supabase · Claude API · Pydantic AI · MCP
-
-Großraum Mexiko-Stadt, offen für einen Umzug · [Portfolio](https://portfolio-azahid-garcia.vercel.app) · [LinkedIn](https://linkedin.com/in/azahidgarcia)
+[LinkedIn](https://linkedin.com/in/azahidgarcia) · [Portfolio](https://portfolio-azahid-garcia.vercel.app) · Großraum Mexiko-Stadt
