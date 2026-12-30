@@ -19,7 +19,7 @@ Ich bin Applied AI Engineer aus Mexiko. Ich baue komplette Systeme mit KI und te
 
 ## Drei Systeme, die du sofort öffnen kannst
 
-Du kannst sie kostenlos nutzen, verändern und installieren. Die ersten beiden sind aus Arbeit für echte Kunden entstanden. Das dritte stammt aus meinen Jahren mit Lagersoftware. Ihre READMEs gibt es in sechs Sprachen. Oberflächen und Handbücher sind heute auf Spanisch, ihre Übersetzungen sind in Arbeit.
+Du kannst sie kostenlos nutzen, verändern und installieren. Die ersten beiden sind aus Arbeit für echte Kunden entstanden. Das dritte stammt aus meinen Jahren mit Lagersoftware. Oberflächen, Handbücher und READMEs gibt es jetzt in allen sechs Sprachen. Die Apps starten standardmäßig auf Spanisch und haben eine Sprachauswahl; die Screenshots in den Handbüchern sind noch auf Spanisch.
 
 ### [Almacén Abierto](https://github.com/AzahidGarcia/almacen-abierto-v1/blob/main/README.de.md)
 
@@ -49,10 +49,10 @@ Du kannst sie kostenlos nutzen, verändern und installieren. Die ersten beiden s
 
 ## Wie ich arbeite
 
-1. **Definieren.** Ich fange bei dem an, was nie passieren darf, und halte die wichtigen Entscheidungen mit ihren Gründen schriftlich fest: [Lager](https://github.com/AzahidGarcia/almacen-abierto-v1/blob/main/docs/DECISIONES.md), [Praxis](https://github.com/AzahidGarcia/consultorio-abierto-v1/blob/main/docs/DECISIONES.md), [Shop](https://github.com/AzahidGarcia/tienda-abierta-v1/blob/main/docs/DECISIONES.md).
+1. **Definieren.** Ich fange bei dem an, was nie passieren darf, und halte die wichtigen Entscheidungen mit ihren Gründen schriftlich fest: [Lager](https://github.com/AzahidGarcia/almacen-abierto-v1/blob/main/docs/de/DECISIONES.md), [Praxis](https://github.com/AzahidGarcia/consultorio-abierto-v1/blob/main/docs/de/DECISIONES.md), [Shop](https://github.com/AzahidGarcia/tienda-abierta-v1/blob/main/docs/de/DECISIONES.md).
 2. **Bauen.** Die KI schreibt den Großteil des Codes und entwirft die Tests und Handbücher. Ich entscheide, was veröffentlicht wird.
 3. **Prüfen.** Ich schaue mir das Ergebnis an wie jemand, der es unter Zeitdruck bedient, wie ein Engineer, wie ein Designer und wie jemand, der es kaputt machen will. Danach versucht ein separates Review, mir Fehler nachzuweisen.
-4. **Absichtlich kaputt machen, bevor es jemand anderes tut.** Für den Tempotest habe ich 50 simulierte Arbeitskräfte gleichzeitig ins Lagersystem geschickt. 6.718-mal griff jemand nach einer Aufgabe, die schon vergeben war. Das System hat jeden dieser Versuche abgelehnt, sodass jede Aufgabe genau eine zuständige Person behielt, aber die Ablehnungen haben alle ausgebremst. Ich habe geändert, wie es die Arbeit verteilt, und denselben Test noch einmal laufen lassen: null wiederholte Versuche. Genau dafür ist ein Lasttest da. [Beide Durchläufe sind öffentlich](https://github.com/AzahidGarcia/almacen-abierto-v1/blob/main/docs/procesos/escalas.md), und auch [was noch fehlt](https://github.com/AzahidGarcia/almacen-abierto-v1/blob/main/docs/cumplimiento.md).
+4. **Absichtlich kaputt machen, bevor es jemand anderes tut.** Für den Tempotest habe ich 50 simulierte Arbeitskräfte gleichzeitig ins Lagersystem geschickt. 6.718-mal griff jemand nach einer Aufgabe, die schon vergeben war. Das System hat jeden dieser Versuche abgelehnt, sodass jede Aufgabe genau eine zuständige Person behielt, aber die Ablehnungen haben alle ausgebremst. Ich habe geändert, wie es die Arbeit verteilt, und denselben Test noch einmal laufen lassen: null wiederholte Versuche. Genau dafür ist ein Lasttest da. [Beide Durchläufe sind öffentlich](https://github.com/AzahidGarcia/almacen-abierto-v1/blob/main/docs/de/procesos/escalas.md), und auch [was noch fehlt](https://github.com/AzahidGarcia/almacen-abierto-v1/blob/main/docs/de/cumplimiento.md).
 
 Ein kleines Budget gehört zur Methode. Wenn die Nutzung begrenzt ist, lernst du, eine Aufgabe gut zu definieren, bevor du fragst, und die Antwort zu prüfen, bevor du noch einmal fragst.
 

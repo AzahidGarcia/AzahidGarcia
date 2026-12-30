@@ -19,7 +19,7 @@
 
 ## 今すぐ開ける3つのシステム
 
-無料で使え、変更も、インストールもできます。最初の2つは、実際のお客様との仕事から生まれました。3つ目は、倉庫向けソフトウェアに携わった年月から生まれました。READMEは6言語で用意しています。画面とマニュアルは現在スペイン語で、翻訳を進めているところです。
+無料で使え、変更も、インストールもできます。最初の2つは、実際のお客様との仕事から生まれました。3つ目は、倉庫向けソフトウェアに携わった年月から生まれました。画面、マニュアル、READMEは、すでに6言語すべてに対応しています。アプリは初期設定ではスペイン語で開き、言語を切り替えられます。マニュアル内のスクリーンショットは、まだスペイン語のままです。
 
 ### [Almacén Abierto](https://github.com/AzahidGarcia/almacen-abierto-v1/blob/main/README.ja.md)
 
@@ -49,10 +49,10 @@
 
 ## 私の進め方
 
-1. **定義する。** 絶対に起きてはいけないことから始め、重要な判断はその理由とともに書き残します：[倉庫](https://github.com/AzahidGarcia/almacen-abierto-v1/blob/main/docs/DECISIONES.md)、[相談室](https://github.com/AzahidGarcia/consultorio-abierto-v1/blob/main/docs/DECISIONES.md)、[ショップ](https://github.com/AzahidGarcia/tienda-abierta-v1/blob/main/docs/DECISIONES.md)。
+1. **定義する。** 絶対に起きてはいけないことから始め、重要な判断はその理由とともに書き残します：[倉庫](https://github.com/AzahidGarcia/almacen-abierto-v1/blob/main/docs/ja/DECISIONES.md)、[相談室](https://github.com/AzahidGarcia/consultorio-abierto-v1/blob/main/docs/ja/DECISIONES.md)、[ショップ](https://github.com/AzahidGarcia/tienda-abierta-v1/blob/main/docs/ja/DECISIONES.md)。
 2. **作る。** コードの大部分はAIが書き、テストとマニュアルの下書きもAIが作ります。何を出すかは私が決めます。
 3. **監査する。** 急いでいる現場の担当者、エンジニア、デザイナー、そして壊そうとする人、それぞれの目で結果を見ます。そのあと、別のレビューが私の間違いを証明しようとします。
-4. **誰かに壊される前に、わざと壊す。** 速度テストでは、シミュレーション上の作業者50人を同時に倉庫システムに送り込みました。すでに誰かが取ったタスクを別の人が取ろうとしたことが、6,718回ありました。システムはそのすべてを拒否したので、どのタスクも担当者は1人のままでしたが、拒否のせいで全員の作業が遅くなりました。仕事の割り振り方を変えて同じテストをもう一度実行すると、重複した取り合いはゼロになりました。負荷テストはそのためにあります。[2回の結果はどちらも公開しています](https://github.com/AzahidGarcia/almacen-abierto-v1/blob/main/docs/procesos/escalas.md)。[まだ足りていないこと](https://github.com/AzahidGarcia/almacen-abierto-v1/blob/main/docs/cumplimiento.md)も公開しています。
+4. **誰かに壊される前に、わざと壊す。** 速度テストでは、シミュレーション上の作業者50人を同時に倉庫システムに送り込みました。すでに誰かが取ったタスクを別の人が取ろうとしたことが、6,718回ありました。システムはそのすべてを拒否したので、どのタスクも担当者は1人のままでしたが、拒否のせいで全員の作業が遅くなりました。仕事の割り振り方を変えて同じテストをもう一度実行すると、重複した取り合いはゼロになりました。負荷テストはそのためにあります。[2回の結果はどちらも公開しています](https://github.com/AzahidGarcia/almacen-abierto-v1/blob/main/docs/ja/procesos/escalas.md)。[まだ足りていないこと](https://github.com/AzahidGarcia/almacen-abierto-v1/blob/main/docs/ja/cumplimiento.md)も公開しています。
 
 予算が少ないことも、方法の一部です。使える量が限られていると、頼む前にタスクをきちんと定義し、もう一度頼む前に答えを確かめることが身につきます。
 

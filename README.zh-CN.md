@@ -19,7 +19,7 @@
 
 ## 三个现在就能打开的系统
 
-都可以免费使用、修改和安装。前两个源自我为真实客户做的项目，第三个来自我做仓库软件的那几年。它们的 README 有六种语言。界面和手册目前是西班牙语，翻译正在进行中。
+都可以免费使用、修改和安装。前两个源自我为真实客户做的项目，第三个来自我做仓库软件的那几年。界面、手册和 README 现在都有这六种语言。应用默认以西班牙语打开，可以用语言选择器切换；手册里的截图目前还是西班牙语。
 
 ### [Almacén Abierto](https://github.com/AzahidGarcia/almacen-abierto-v1/blob/main/README.zh-CN.md)
 
@@ -49,10 +49,10 @@
 
 ## 我的工作方式
 
-1. **定义。** 我从绝对不能发生的事开始，并把关键决策和理由都写下来：[仓库](https://github.com/AzahidGarcia/almacen-abierto-v1/blob/main/docs/DECISIONES.md)、[诊室](https://github.com/AzahidGarcia/consultorio-abierto-v1/blob/main/docs/DECISIONES.md)、[网店](https://github.com/AzahidGarcia/tienda-abierta-v1/blob/main/docs/DECISIONES.md)。
+1. **定义。** 我从绝对不能发生的事开始，并把关键决策和理由都写下来：[仓库](https://github.com/AzahidGarcia/almacen-abierto-v1/blob/main/docs/zh-CN/DECISIONES.md)、[诊室](https://github.com/AzahidGarcia/consultorio-abierto-v1/blob/main/docs/zh-CN/DECISIONES.md)、[网店](https://github.com/AzahidGarcia/tienda-abierta-v1/blob/main/docs/zh-CN/DECISIONES.md)。
 2. **构建。** 大部分代码由 AI 来写，测试和手册的初稿也由它来起草。发布什么由我决定。
 3. **审查。** 我分别站在赶时间的操作员、工程师、设计师和想把它弄坏的人的角度看结果。然后，再由一次独立的审查来试着证明我错了。
-4. **抢在别人之前，故意把它弄坏。** 做速度测试时，我让 50 名模拟工人同时进入仓库系统。有 6,718 次，有人去拿一个已经被别人拿走的任务。系统拒绝了每一次，所以每个任务始终只有一个负责人，但这些拒绝拖慢了所有人。我改了它分配工作的方式，再跑同一个测试：重复争抢为零。负载测试就是为了这个。[两次运行的结果都是公开的](https://github.com/AzahidGarcia/almacen-abierto-v1/blob/main/docs/procesos/escalas.md)，[还缺什么](https://github.com/AzahidGarcia/almacen-abierto-v1/blob/main/docs/cumplimiento.md)也是公开的。
+4. **抢在别人之前，故意把它弄坏。** 做速度测试时，我让 50 名模拟工人同时进入仓库系统。有 6,718 次，有人去拿一个已经被别人拿走的任务。系统拒绝了每一次，所以每个任务始终只有一个负责人，但这些拒绝拖慢了所有人。我改了它分配工作的方式，再跑同一个测试：重复争抢为零。负载测试就是为了这个。[两次运行的结果都是公开的](https://github.com/AzahidGarcia/almacen-abierto-v1/blob/main/docs/zh-CN/procesos/escalas.md)，[还缺什么](https://github.com/AzahidGarcia/almacen-abierto-v1/blob/main/docs/zh-CN/cumplimiento.md)也是公开的。
 
 预算少也是方法的一部分。用量有限时，你会学会在提问前把任务定义清楚，在再问一次之前先检查答案。
 

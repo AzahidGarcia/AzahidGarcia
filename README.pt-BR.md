@@ -19,7 +19,7 @@ Sou engenheiro de IA aplicada, do México. Construo sistemas completos com IA e 
 
 ## Três sistemas que você pode abrir agora mesmo
 
-Você pode usar, modificar e instalar de graça. Os dois primeiros nasceram de trabalhos para clientes reais. O terceiro vem dos meus anos com software de armazém. Os READMEs deles estão em seis idiomas. As telas e os manuais hoje estão em espanhol, e a tradução está em andamento.
+Você pode usar, modificar e instalar de graça. Os dois primeiros nasceram de trabalhos para clientes reais. O terceiro vem dos meus anos com software de armazém. As telas, os manuais e os READMEs já estão nos seis idiomas. Os apps abrem em espanhol por padrão e têm seletor de idioma; as capturas de tela dos manuais continuam em espanhol.
 
 ### [Almacén Abierto](https://github.com/AzahidGarcia/almacen-abierto-v1/blob/main/README.pt-BR.md)
 
@@ -49,10 +49,10 @@ Você pode usar, modificar e instalar de graça. Os dois primeiros nasceram de t
 
 ## Como eu trabalho
 
-1. **Definir.** Começo pelo que nunca pode acontecer e registro as decisões principais com seus motivos: [armazém](https://github.com/AzahidGarcia/almacen-abierto-v1/blob/main/docs/DECISIONES.md), [consultório](https://github.com/AzahidGarcia/consultorio-abierto-v1/blob/main/docs/DECISIONES.md), [loja](https://github.com/AzahidGarcia/tienda-abierta-v1/blob/main/docs/DECISIONES.md).
+1. **Definir.** Começo pelo que nunca pode acontecer e registro as decisões principais com seus motivos: [armazém](https://github.com/AzahidGarcia/almacen-abierto-v1/blob/main/docs/pt-BR/DECISIONES.md), [consultório](https://github.com/AzahidGarcia/consultorio-abierto-v1/blob/main/docs/pt-BR/DECISIONES.md), [loja](https://github.com/AzahidGarcia/tienda-abierta-v1/blob/main/docs/pt-BR/DECISIONES.md).
 2. **Construir.** A IA escreve a maior parte do código e faz os rascunhos dos testes e dos manuais. Eu decido o que é publicado.
 3. **Auditar.** Olho o resultado como o operador com pressa, como o engenheiro, como o designer e como quem tenta quebrá-lo. Depois, uma revisão separada tenta provar que estou errado.
-4. **Quebrar de propósito, antes que outra pessoa quebre.** No teste de velocidade, coloquei 50 trabalhadores simulados no sistema de armazém ao mesmo tempo. 6.718 vezes, alguém tentou pegar uma tarefa que já tinha dono. O sistema recusou cada tentativa, então toda tarefa continuou com um único responsável, mas as recusas deixaram todo mundo mais lento. Mudei a forma como ele distribui o trabalho e rodei o mesmo teste de novo: zero tentativas repetidas. É para isso que serve um teste de carga. [As duas execuções são públicas](https://github.com/AzahidGarcia/almacen-abierto-v1/blob/main/docs/procesos/escalas.md), assim como [o que ainda falta](https://github.com/AzahidGarcia/almacen-abierto-v1/blob/main/docs/cumplimiento.md).
+4. **Quebrar de propósito, antes que outra pessoa quebre.** No teste de velocidade, coloquei 50 trabalhadores simulados no sistema de armazém ao mesmo tempo. 6.718 vezes, alguém tentou pegar uma tarefa que já tinha dono. O sistema recusou cada tentativa, então toda tarefa continuou com um único responsável, mas as recusas deixaram todo mundo mais lento. Mudei a forma como ele distribui o trabalho e rodei o mesmo teste de novo: zero tentativas repetidas. É para isso que serve um teste de carga. [As duas execuções são públicas](https://github.com/AzahidGarcia/almacen-abierto-v1/blob/main/docs/pt-BR/procesos/escalas.md), assim como [o que ainda falta](https://github.com/AzahidGarcia/almacen-abierto-v1/blob/main/docs/pt-BR/cumplimiento.md).
 
 Um orçamento pequeno faz parte do método. Quando o uso é limitado, você aprende a definir bem a tarefa antes de pedir e a conferir a resposta antes de perguntar de novo.
 

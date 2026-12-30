@@ -19,7 +19,7 @@ Soy ingeniero de IA aplicada, de México. Construyo sistemas completos con IA y 
 
 ## Tres sistemas que puedes abrir ahora mismo
 
-Puedes usarlos, modificarlos e instalarlos gratis. Los dos primeros surgieron de trabajo para clientes reales. El tercero viene de mis años en software de almacenes. Sus README están en seis idiomas. Las pantallas y los manuales hoy están en español, y su traducción está en camino.
+Puedes usarlos, modificarlos e instalarlos gratis. Los dos primeros surgieron de trabajo para clientes reales. El tercero viene de mis años en software de almacenes. Las pantallas, los manuales y los README ya están en los seis idiomas. Las apps abren en español por defecto y tienen selector de idioma; las capturas de los manuales siguen en español.
 
 ### [Almacén Abierto](https://github.com/AzahidGarcia/almacen-abierto-v1)
 
